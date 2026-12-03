@@ -8,6 +8,8 @@ Since 24 September 2026 I have directed a team of AI agents through 1,299 merged
 
 ## Public work
 
+- [ShopConvergence MCP demo](https://github.com/virgilrenfroe/shopconvergence-mcp-demo) — a read-only connector for a fictional shop, demo data only
+- [Newton labs MCP](https://github.com/virgilrenfroe/seethesystems-newton-mcp) — an AI tutor drives a Newton's laws lesson inside safe limits
 - [How Surfaces Work](https://seethesystems.com/how-surfaces-work/) — materials lab
 - [How Textures Work](https://how-textures-work-production.up.railway.app/) — texture and UV lab
 - [Flow Atelier](https://seethesystems.com/flow-atelier/) — music-driven flow field
