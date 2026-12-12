@@ -1,19 +1,26 @@
 # Virgil Renfroe
 
-I design interactive lessons and I direct AI agent teams that ship software.
+I design interactive STEM labs you can open in a browser, and I direct AI agents to build them. I check every change before it ships.
 
-The public labs and tools live at [See the Systems](https://seethesystems.com/). They are built for high school and intro college students. I also direct [ShopConvergence](https://shopconvergence.com/), a CRM and books desk for home-improvement shops.
+I taught Critical Writing, Humanities, and Analytical Reasoning at NC A&T for twelve years, and I was the department's Director of Digital Learning from 2008 to 2012.
 
-Since 24 September 2026 I have directed a team of AI agents through 1,299 merged pull requests, and I check the work before it ships. Most of that work is in private repositories.
+**Start here:** [Interactive STEM Labs](https://seethesystems.com/labs/) · [How it's built](https://seethesystems.com/architecture/) · [How I test AI](https://seethesystems.com/testing/)
 
-## Public work
+## Labs
 
-- [ShopConvergence MCP demo](https://github.com/virgilrenfroe/shopconvergence-mcp-demo) — a read-only connector for a fictional shop, demo data only
-- [Newton labs MCP](https://github.com/virgilrenfroe/seethesystems-newton-mcp) — an AI tutor drives a Newton's laws lesson inside safe limits
-- [How Surfaces Work](https://seethesystems.com/how-surfaces-work/) — materials lab
-- [How Textures Work](https://how-textures-work-production.up.railway.app/) — texture and UV lab
-- [Flow Atelier](https://seethesystems.com/flow-atelier/) — music-driven flow field
-- [1099 Readiness Check](https://seethesystems.com/1099-readiness-check/) — which payees may need a 1099
-- [NC Contractor Check](https://seethesystems.com/nc-contractor-check/) and [FL Contractor Check](https://seethesystems.com/fl-contractor-check/) — checklists for homeowners
+- [Physics Lab](https://seethesystems.com/physics-lab/): sixteen lessons on mechanics, waves, circuits, magnets, and light, with numbers that change as you play
+- [Light Lab](https://seethesystems.com/light-lab/): apertures, lenses, and how light bends
+- [Linear Algebra for Graphics](https://seethesystems.com/seen-geometry/): twelve lessons, each one a transform
+- [How Machines Work](https://seethesystems.com/how-machines-work/): thirteen machines on the bench, from gears and pulleys to cams and worm gears
+- [Soft Matter Lab](https://seethesystems.com/soft-matter-lab/): waves, cloth, flow, and surface tension
+- [How Surfaces Work](https://seethesystems.com/how-surfaces-work/): fourteen lessons on how a surface returns light
+- [Inside the Atom](https://seethesystems.com/how-atoms-work/): build any of 118 atoms, then bonding and molecular shapes in 3D
 
-Greensboro, NC.
+The six flagship labs (Physics, Light, Linear Algebra for Graphics, Machines, Soft Matter, and Surfaces) have public repos; the live lessons are the work.
+
+## AI and the desk
+
+- [How I test AI](https://seethesystems.com/testing/): golden, red-team, and holdout sets, with scores from the last run
+- [ShopConvergence](https://shopconvergence.com/): a CRM and books desk for home-improvement shops, with an AI assistant that drafts and waits for a person's approval
+
+Greensboro, NC
