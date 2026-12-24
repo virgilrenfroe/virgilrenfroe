@@ -8,16 +8,16 @@ I taught Critical Writing, Humanities, and Analytical Reasoning at NC A&T for tw
 
 ## Labs
 
-- [Physics Lab](https://seethesystems.com/physics-lab/): sixteen lessons on mechanics, waves, circuits, magnets, and light, with numbers that change as you play · [source](https://github.com/virgilrenfroe/physics-lab)
-- [Light Lab](https://seethesystems.com/light-lab/): apertures, lenses, and how light bends · [source](https://github.com/virgilrenfroe/light-lab)
-- [Linear Algebra for Graphics](https://seethesystems.com/seen-geometry/): twelve lessons, each one a transform · [source](https://github.com/virgilrenfroe/seen-geometry)
-- [How Machines Work](https://seethesystems.com/how-machines-work/): twelve machines on the bench, from gears and pulleys to cams and worm gears · [source](https://github.com/virgilrenfroe/how-machines-work)
-- [Soft Matter Lab](https://seethesystems.com/soft-matter-lab/): waves, cloth, flow, and surface tension · [source](https://github.com/virgilrenfroe/soft-matter-lab)
-- [How Surfaces Work](https://seethesystems.com/how-surfaces-work/): fourteen lessons on how a surface returns light · [source](https://github.com/virgilrenfroe/how-surfaces-work)
-- [Inside the Atom](https://seethesystems.com/how-atoms-work/): build any of 118 atoms, then bonding and molecular shapes in 3D · [source](https://github.com/virgilrenfroe/how-atoms-work)
-- [Universal Labs](https://seethesystems.com/universal-labs/): 23 interactive lessons across nine disciplines · [source](https://github.com/virgilrenfroe/universal-labs)
+- [Physics Lab](https://seethesystems.com/physics-lab/): sixteen lessons on mechanics, waves, circuits, magnets, and light, with numbers that change as you play
+- [Light Lab](https://seethesystems.com/light-lab/): apertures, lenses, and how light bends
+- [Linear Algebra for Graphics](https://seethesystems.com/seen-geometry/): twelve lessons, each one a transform
+- [How Machines Work](https://seethesystems.com/how-machines-work/): twelve machines on the bench, from gears and pulleys to cams and worm gears
+- [Soft Matter Lab](https://seethesystems.com/soft-matter-lab/): waves, cloth, flow, and surface tension
+- [How Surfaces Work](https://seethesystems.com/how-surfaces-work/): fourteen lessons on how a surface returns light
+- [Inside the Atom](https://seethesystems.com/how-atoms-work/): build any of 118 atoms, then bonding and molecular shapes in 3D
+- [Universal Labs](https://seethesystems.com/universal-labs/): 23 interactive lessons across nine disciplines
 
-Every lab above is live at [seethesystems.com](https://seethesystems.com/); the live lessons are the work. The source for each one is public on GitHub (linked above).
+Every lab above is live at [seethesystems.com](https://seethesystems.com/); the live lessons are the work.
 
 ## Skills and agents
 
